@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.4.14",
-  "sha256": "70f44d744ad31faa7e620383510726b44c9af96c2d241a90a0777cbc6a09301d",
+  "versionCode": 23,
+  "versionName": "0.5.1",
+  "sha256": "ea98b3b83647b0a12e518e658627336c2b1099f86c5ad1f7b1a63d792ce03f6f",
   "apk": "TerraEase-mobile-pilot.apk",
-  "notes": "采集不再依赖经纪人登录或测绘任务。采集页可选择农作物，并随工程保存用于成果上传。"
+  "notes": "修复 GNSS 卫星数与设备网页不一致的问题；新增独立 1 秒 GNSS 状态自动刷新，避免定位状态长时间停留在差分；优化成果上传与提示文案。"
 }
